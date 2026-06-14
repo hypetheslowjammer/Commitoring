@@ -1,15 +1,13 @@
 #include <stdio.h>
 
-int main() {
-float m1 = 8;
-float m2 = 9;
-float m3 = 7;
-if ((m1 + m2 + m3) / 3 >= 7) {
-    printf("Aluno aprovado, parabens!");
-} else {
-    printf("Aluno reprovado, seu bucha!");
-
+int quadrado(int n) {
+return n * n;
 }
-  return 0;
+
+int main() {
+    int resultado = quadrado(5);
+    printf("%d\n", resultado);
+     
+    return 0;
 }
 
